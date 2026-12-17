@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Label Autofill for Discogs</title>
+<style>
+  body{font:14px/1.4 system-ui,sans-serif;margin:16px;min-width:340px;color:#222}
+  h1{font-size:16px;margin:0 0 12px}
+  label{display:block;margin:8px 0 2px;font-weight:600}
+  input[type=text],input[type=tel]{width:100%;box-sizing:border-box;padding:6px;border:1px solid #bbb;border-radius:4px}
+  .row{display:flex;gap:8px}.row>div{flex:1}
+  .chk{display:flex;gap:6px;align-items:center;font-weight:400;margin:6px 0}
+  small{color:#666}
+  button{margin-top:14px;padding:8px 14px;border:0;border-radius:5px;background:#333;color:#fff;cursor:pointer}
+  #saved{margin-left:8px;color:#15803d}
+</style>
+</head>
+<body>
+<h1>Label Autofill for Discogs</h1>
+<button id="runNow" style="margin:0 0 10px">Run autofill on this tab</button><span id="runMsg" style="margin-left:8px"></span>
+
+<label for="phone">Phone number</label>
+<input id="phone" type="tel" placeholder="555-555-5555">
+
+<label>Package (inches)</label>
+<div class="row">
+  <div><small>Length</small><input id="length" type="text"></div>
+  <div><small>Width</small><input id="width" type="text"></div>
+  <div><small>Height</small><input id="height" type="text"></div>
+</div>
+
+<label>Weight</label>
+<div class="row">
+  <div><small>lb</small><input id="weightLb" type="text"></div>
+  <div><small>oz</small><input id="weightOz" type="text"></div>
+</div>
+
+<label for="service">Shipping service to select</label>
+<input id="service" type="text">
+
+<label for="checkboxKeywords">Tick checkboxes whose label contains</label>
+<input id="checkboxKeywords" type="text">
+<small>Comma separated, case insensitive.</small>
+
+<label class="chk"><input id="clearEmail" type="checkbox"> Clear the email field</label>
+<label class="chk"><input id="confirmAddress" type="checkbox"> Confirm the validated address</label>
+<label class="chk"><input id="autoRun" type="checkbox"> Run automatically when the label form opens</label>
+<label class="chk"><input id="panelVisible" type="checkbox"> Show the on-page panel (log and field report)</label>
+
+<button id="save">Save</button><span id="saved"></span>
+<script src="options.js"></script>
+</body>
+</html>

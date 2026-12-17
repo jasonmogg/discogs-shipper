@@ -1,0 +1,10 @@
+#dsa-panel{position:fixed;right:16px;bottom:16px;z-index:2147483647;width:280px;background:#fff;color:#222;border:1px solid #ccc;border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,.18);font:13px/1.4 system-ui,sans-serif}
+#dsa-panel .dsa-head{display:flex;justify-content:space-between;align-items:center;padding:8px 10px;border-bottom:1px solid #eee}
+#dsa-panel .dsa-x{border:0;background:none;font-size:18px;cursor:pointer;color:#666}
+#dsa-panel .dsa-btns{display:flex;gap:6px;padding:8px 10px}
+#dsa-panel .dsa-btns button{flex:1;padding:6px;border:1px solid #333;border-radius:5px;background:#333;color:#fff;cursor:pointer;font:inherit}
+#dsa-panel .dsa-btns .dsa-report{background:#fff;color:#333}
+#dsa-panel .dsa-log{max-height:180px;overflow:auto;padding:0 10px 8px}
+#dsa-panel .dsa-line{padding:2px 0;border-bottom:1px dotted #eee}
+#dsa-panel .dsa-line.warn{color:#b45309}
+#dsa-panel .dsa-line.ok{color:#15803d;font-weight:600}
